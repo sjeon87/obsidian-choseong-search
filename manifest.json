@@ -1,0 +1,10 @@
+{
+  "id": "choseong-search",
+  "name": "Choseong Search",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Find notes in the Quick Switcher and Search by Korean initial consonants (choseong).",
+  "author": "Seth Jeon",
+  "fundingUrl": "https://www.buymeacoffee.com/lungo",
+  "isDesktopOnly": false
+}
