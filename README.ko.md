@@ -8,6 +8,8 @@ Obsidian의 **Quick Switcher**와 **Search**에서 **한글 초성**으로 노�
 
 Obsidian의 기본 매칭은 입력한 문자를 노트 이름의 문자와 그대로 비교합니다. 한글 초성은 음절과 다른 문자이므로 `ㅇㅅㄷㅇ` 같은 검색어로는 아무것도 찾지 못합니다. **Choseong Search**는 두 검색 창에 초성 매칭을 추가하고, 초성이 없는 검색어는 그대로 Obsidian에 맡깁니다.
 
+👉 **[Obsidian 커뮤니티 플러그인에서 설치하기](https://community.obsidian.md/plugins/choseong-search)**
+
 ## 주요 기능
 
 - **Quick Switcher 초성 검색**: 초성을 입력해 파일 이름, 경로, 노트 별칭(alias)을 찾습니다. 일치한 음절은 제안 목록에서 강조 표시됩니다.
@@ -57,6 +59,12 @@ Obsidian의 기본 매칭은 입력한 문자를 노트 이름의 문자와 그�
 - **100% 로컬 동작**: 외부 네트워크 통신, 계정 연동, 유료 결제, 광고, 볼트 외부 파일 접근 및 텔레메트리가 전혀 없습니다.
 
 ## 설치 방법
+
+### 커뮤니티 플러그인에서 설치 (권장)
+
+1. Obsidian **설정 → 커뮤니티 플러그인 → 탐색(Browse)**을 엽니다.
+2. **Choseong Search**를 검색하거나 [플러그인 페이지](https://community.obsidian.md/plugins/choseong-search)를 엽니다.
+3. **설치(Install)** 후 **활성화(Enable)**합니다.
 
 ### BRAT
 

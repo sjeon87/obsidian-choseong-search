@@ -8,6 +8,8 @@ Find notes in the **Quick Switcher** and **Search** by Korean initial consonants
 
 Obsidian's built-in matching compares the characters you type with the characters in a note's name. Korean initial consonants are not the same characters as the syllables they stand for, so a query like `ㅇㅅㄷㅇ` finds nothing. **Choseong Search** adds choseong-aware matching to both search surfaces while leaving every other query to Obsidian.
 
+👉 **[Install from Obsidian Community Plugins](https://community.obsidian.md/plugins/choseong-search)**
+
 ## Features
 
 - **Quick Switcher choseong search**: Type initial consonants to match file names, paths, and note aliases. Matched syllables are highlighted in the suggestion list.
@@ -57,6 +59,12 @@ Obsidian's built-in matching compares the characters you type with the character
 - **100% local**: This plugin makes no network requests, requires no external account or payment, contains no ads, accesses no files outside the vault, and collects no telemetry.
 
 ## Installation
+
+### From Obsidian Community Plugins (Recommended)
+
+1. Open **Settings → Community plugins** in Obsidian and click **Browse**.
+2. Search for **Choseong Search** (or open [the plugin directory page](https://community.obsidian.md/plugins/choseong-search)).
+3. Click **Install**, then **Enable**.
 
 ### Via BRAT
 
